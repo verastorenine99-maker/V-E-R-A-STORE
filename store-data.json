@@ -51,11 +51,11 @@
     "instapayEnabled": false,
     "maintenanceEnabled": false,
     "maintenanceMessage": "في عطل يا رجاله اتقلو عشان المشكله دقايق و هتتحل",
-    "launchEnabled": false,
+    "launchEnabled": true,
     "launchAuto24h": false,
     "launchStartedAt": 1797617605367,
     "launchTitle": "قريباً جداً — الإطلاق الرسمي",
-    "launchDate": "2026-12-18T20:15",
+    "launchDate": "2026-12-20T20:15",
     "launchMessage": "استعدوا لتشكيلة V E R Λ الجديدة — المتجر يفتح قريباً!"
   },
   "coupons": [
